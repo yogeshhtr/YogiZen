@@ -2,7 +2,7 @@
 
 <img src="icon_preview.png" width="120" align="right" />
 
-**Calm in your pocket.** Breathing, nature sounds, a mala, guided yoga and a mood journal, all under a night-sky
+**Calm in your pocket.** Breathing, nature sounds, a mala, guided yoga, and a five-pillar growth system with a journal, all under a night-sky
 design. No ads, no account, works offline, and everything stays on your phone.
 
 ## 🌬️ Breathe
@@ -40,12 +40,26 @@ The phone's own voice reads each step and a bell marks each change, so you can j
 * 🔔 **Meditation timer**: 5–45 minutes, with an optional bell every 1, 5 or 10 minutes.
 * Pause, skip or stop at any time. The routine pauses if you leave the tab.
 
-## 📔 Journal
-* A daily affirmation.
-* Your numbers: 🔥 day streak, 🧘 calm minutes this week, 📿 mantras today, 🌱 total sessions.
-* **How do you feel?** Pick one of 5 faces.
-* **3 good things today**, plus a note.
-* A 30-day mood map and your earlier days.
+## 🌱 Grow: the five pillars of a well-developed life
+Motivation fades, but small daily actions build a person. Grow turns five life goals into **3 tiny actions a day per
+pillar**: one core habit, plus two that change every day so it never gets boring.
+
+| Pillar | Goal | Daily core habit |
+|---|---|---|
+| 💪 **Physical** | good sleep · healthy food · enough exercise | 😴 Sleep 7–8 h, in bed before 11 |
+| 🧠 **Mental** | creativity · knowledge · rational thinking | 📚 Read or learn for 20 min |
+| 🕉️ **Spiritual** | present moment · calm Buddha mind · grounded | 🌬️ 5 min of stillness (Breathe / Mala / Flow) |
+| 🤝 **Relational** | win friends · understand people | ❤️ Make someone feel genuinely valued |
+| 💰 **Financial** | earn · save · invest · no money worry | 🧾 Write down everything you spend |
+
+* **My why**: your own reason for each pillar, shown every day. Tap it to edit. This is the anchor when motivation
+  fades.
+* **Balance wheel**: a pentagon of the last 7 days that shows your strongest pillar and the one that needs love.
+* **Growth levels**: every action = 10 XP, from 🌰 Seed through 🌱 🌿 🪴 🌳 🌲 to ✨ **Bodhi tree**.
+* A 🔥 streak per pillar, and a bell when a pillar is complete for the day.
+* ⏰ **Morning nudge** (optional): a notification with one tiny step for your weakest pillar.
+* Also on this tab: a daily affirmation, your practice numbers, a mood face per day, 3 good things, a note, a 30-day
+  mood map and earlier days.
 
 ## Building
 Put this folder in its own GitHub repository. **Actions** then builds **YogiZen.apk** and publishes it as Release `vNN`.

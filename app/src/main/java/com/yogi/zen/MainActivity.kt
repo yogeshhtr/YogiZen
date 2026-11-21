@@ -32,7 +32,7 @@ class MainActivity : AppCompatActivity() {
     private val nav = mutableListOf<Pair<TextView, TextView>>()
     var current = 0
         private set
-    private val tabs = listOf("🌬️" to "Breathe", "🎧" to "Sounds", "📿" to "Mala", "🧘" to "Flow", "📔" to "Journal")
+    private val tabs = listOf("🌬️" to "Breathe", "🎧" to "Sounds", "📿" to "Mala", "🧘" to "Flow", "🌱" to "Grow")
 
     private val tick = object : Runnable {
         override fun run() {
@@ -85,7 +85,13 @@ class MainActivity : AppCompatActivity() {
         root.addView(bar, LinearLayout.LayoutParams(MATCH, WRAP))
         setContentView(root)
         onBackPressedDispatcher.addCallback(this, back)
-        show(Store.int("tab", 0).coerceIn(0, tabs.size - 1))
+        show(intent.getIntExtra("tab", Store.int("tab", 0)).coerceIn(0, tabs.size - 1))
+        Pillars.schedule(this)
+    }
+
+    override fun onNewIntent(intent: android.content.Intent) {
+        super.onNewIntent(intent)
+        if (intent.hasExtra("tab")) show(intent.getIntExtra("tab", 0).coerceIn(0, tabs.size - 1))
     }
 
     fun show(i: Int) {

@@ -9,7 +9,7 @@ import java.text.SimpleDateFormat
 import java.util.Calendar
 import java.util.Locale
 
-/** Mood, gratitude and a few words a day, plus your practice numbers. */
+/** Grow: the five pillars of life, plus mood, gratitude and a few words a day. */
 class JournalTab(private val a: MainActivity) {
     private val faces = listOf("😞", "😕", "😐", "🙂", "😄")
     private val words = listOf("Low", "Meh", "Okay", "Good", "Great")
@@ -34,7 +34,7 @@ class JournalTab(private val a: MainActivity) {
     fun build(): View {
         val (sv, col) = a.page()
         val today = Day.key()
-        col.addView(a.header("Journal", SimpleDateFormat("EEEE, d MMMM", Locale.US).format(Calendar.getInstance().time)))
+        col.addView(a.header("Grow", SimpleDateFormat("EEEE, d MMMM", Locale.US).format(Calendar.getInstance().time)))
 
         // ---------- affirmation
         val aff = a.card(0x338C6DFF)
@@ -50,6 +50,9 @@ class JournalTab(private val a: MainActivity) {
         st.addView(box("📿", "${Stats.mantras(today)}", "mantras today"))
         st.addView(box("🌱", "${Stats.total("sessions")}", "sessions"))
         col.addView(st)
+
+        // ---------- the five pillars: physical, mental, spiritual, relational, financial
+        PillarsSection(a).addTo(col)
 
         // ---------- today's entry
         val all = Store.obj("journal")
